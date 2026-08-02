@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: sans-serif;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-slate-950/80 min-h-screen flex flex-col;
+}
+
+/*********************/
+/* Custom scroll bar */
+/*********************/
+::-webkit-scrollbar {
+  width: 2px; /* scroll bar width */
+}
+
+::-webkit-scrollbar-thumb {
+  height: 30%; /* scroll bar height */
+  background: #217af4; /* scroll bar color */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: none; /*scroll bar background color*/
+}
